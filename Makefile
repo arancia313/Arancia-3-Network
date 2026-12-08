@@ -127,7 +127,7 @@ comp:
 	$(Q)zip -r CA3N.zip b
 	@echo "Done!"
 mov:
-	$(Q)cp -r b $(BLASH_OP)
+	$(Q)cp -r b $(SK)/blash
 	$(Q)rm -rf b
 	@echo "Moved blash to $(SK)/blash."
 back:
