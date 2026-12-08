@@ -23,10 +23,7 @@ const set =
         "extended":true
     }
 }`
-const references = 
-`{
-    "num1":"Warning: "
-}`
+const references = `{"num1":"Warning: "}`
 // I'm leaving this comment here to prevent you from accidentally editing the code on the bottom.
 const formatted = JSON.parse(set); const formatted2 = JSON.parse(references)
 // Do NOT edit those, they are custom JavaScript strings from the parsed JSON strings that i made for them to sync.
