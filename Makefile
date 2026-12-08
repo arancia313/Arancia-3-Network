@@ -114,22 +114,3 @@ ripe:
 	@echo "|==============================|"
 	@echo "|Ok, i removed everything here.|"
 	@echo "|==============================|"
-server:
-	clear
-	@echo "i'm now connecting you to Arancia 3's Server".
-	$(Q)socat TCP-LISTEN:30003,fork,reuseaddr TCP:127.0.0.1:30003
-s-connect:
-	clear
-	@echo "Connected."
-	$(Q)nc 127.0.0.1 30003
-comp:
-	@echo "Compressing.."
-	$(Q)zip -r CA3N.zip b
-	@echo "Done!"
-mov:
-	$(Q)cp -r b $(SK)/blash
-	$(Q)rm -rf b
-	@echo "Moved blash to $(SK)/blash."
-back:
-	$(Q)mv  $(SK)/blash/b b
-	@echo "Moved blash back to root."

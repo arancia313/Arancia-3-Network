@@ -18,7 +18,7 @@ instantly detect it and will show a notification at start: "New Version Availabl
 
 #### Important things to know about this network
 ## 1. SK-GCC
-This network uses an important system called "sk-gcc". It's a requirement for running the network,
+This network uses an important toolchain called "sk-gcc". It's a requirement for running the network,
 so make sure to have sk-gcc enabled on the A3S (it is enabled by default). If you refuse to activate 
 sk-gcc or maybe you don't feel like enabling it, you will get this error screen:
 
@@ -32,42 +32,31 @@ If you have a modified A3S with another firmware rather than Schedule (sCHEc for
 ## How to install WSL for the network (for those who are new to WSL)
 You just need to have your classic cmd terminal (Make sure to run it as administrator to prevent permission errors!).
 You will need to Execute this command:
-              wsl --install
+```sh
+wsl --install
+```
 This will install everything you need.
-## How to connect to the network
-This network Works kind of like CloudLink, that Scratch Extension you use every day. To do this, here are some things that you need:
- - A modern windows 10 or 11 PC. Older PC's (like those who have windows 7 or Vista) are able to connect only as clients,
-because they do not have the commands to make host for the server. 
- - WSL, Windows subsystem for Linux (works flawlessly).
- - An Ubuntu Terminal.
- Clone the source code by using this command:
-              git clone https://github.com/arancia313/Arancia-3-Network
-Then, execute this command:
-              make clean && make server
-This command will radically remove the blash and connect you to localhost:30003.
-
-#### Arancia 3 focusing to the clients
-
-You just need to have a terminal (Make sure to have the WSL one, and not the classic CMD one!).
-you need to execute this command:
-              make s-connect
-This will connect you to localhost:30003, just like you would expect.
 ## How to connect to the network (on the A3S)
 Very simple. You just need to go to the Arancia 3 Network category (that orange icon with the star).
  - Then, click "Sign up for Arancia 3 Network".
  - Now, once you are on the A3N window, click the "Use existing account" button.
  - Just authenthicate, login, and you're done.
  - After you logged in, a window will appear. This window like, "Thank you, player5830".
- - Now, just click anywhere to go into the XMB.
+ - Now, just click to close.
 ## How to make the Compact A3N
 This is very simple for some windows 10 and 11 users, but it's a bit tough for users with an older OS.
  - For windows 11 users, you need to execute this command, if you have WSL:
-              make
+
+```sh
+make
+```
  - For windows 7 or older users, make doesn't exist. But there is a way to bypass this.
  make sure you have Git bash, because it will not work on powershell.
  Execute this command right here, since the program is installed here:
-              ./make.exe
- To clean up everything, you need to execute those commands:
+```sh
+./make.exe
+``` 
+To clean up everything, you need to execute those commands:
 For windows 11 users: make clean | For windows 7 or older users: ./make.exe clean.
 You will literally unlock some more features, like the new A3N Live.
 ## A store without life
