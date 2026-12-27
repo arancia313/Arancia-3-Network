@@ -6,4 +6,10 @@ while true; do
     echo "Exiting..."
     break
   fi
+  if [ "$userInput" = clear ]; then
+    clear
+  fi
+  if [ "$userInput" = echo ]; then
+    echo $*
+  fi
 done
