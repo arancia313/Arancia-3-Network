@@ -9,7 +9,4 @@ while true; do
   if [ "$userInput" = clear ]; then
     clear
   fi
-  if [ "$userInput" = echo $* ]; then
-    echo $*
-  fi
 done
