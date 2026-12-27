@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 echo "$LOGIN, welcome to Arancia 3 Bump (RSH)."
 while true; do
-  read -p "$LOGIN@RSH:$" userInput
+  read -p "$LOGIN@RSH:$ " userInput
   if [ "$userInput" = exit ]; then
     echo "Exiting..."
     break
