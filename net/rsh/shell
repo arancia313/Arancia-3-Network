@@ -1,6 +1,4 @@
 #!/usr/bin/bash
-read -p "$HOSTNAME Login: " login
-export RSHLOGIN="$login"
 echo "$LOGIN, welcome to Arancia 3 Bump (RSH)."
 while true; do
   read -p "$LOGIN@RSH:$" userInput
