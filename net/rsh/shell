@@ -1,5 +1,9 @@
 #!/usr/bin/bash
-echo "$LOGIN, Welcome to Arancia 3 Bump (RSH)."
+cat <<- EOF
+$LOGIN, Welcome to Arancia 3 Bump (RSH).
+  - Operating user: $LOGIN
+  - Hostname: $HOSTNAME
+EOF
 while true; do
   read -p "$LOGIN@RSH:$ " userInput
   if [ "$userInput" = exit ]; then
