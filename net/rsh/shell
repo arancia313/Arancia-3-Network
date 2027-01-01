@@ -9,8 +9,7 @@ while true; do
   if [ "$userInput" = exit ]; then
     echo "Exiting..."
     break
-  fi
-  if [ "$userInput" = clear ]; then
-    clear
+  else
+    $userInput
   fi
 done
